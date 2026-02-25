@@ -225,8 +225,3 @@ Edit `src/main/resources/application.properties` to customize:
 3. **Add testing**: Write unit tests in `src/test/java/` using JUnit 5 (included via `spring-boot-starter-test`).
 4. **CI/CD**: Push the Docker image to a registry (Docker Hub, AWS ECR, GitHub Container Registry) in your pipeline.
 5. **Orchestration**: Deploy the image to Kubernetes, Docker Compose, or cloud platforms.
-
----
-
-License
-This repository follows the project license in `LICENSE`.
