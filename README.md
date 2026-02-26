@@ -204,7 +204,6 @@ curl http://localhost:8080/api/health
 ```
 
 ### Configuration
-
 Edit `src/main/resources/application.properties` to customize:
 - Server port (`server.port`)
 - Logging levels (`logging.level.*`)
